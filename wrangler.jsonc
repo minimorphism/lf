@@ -1,0 +1,14 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "lf",
+	"main": "src/index.js",
+	"compatibility_date": "2026-11-28",
+	"d1_databases": [
+		{
+			"binding": "VOLT_DB",
+			"database_name": "volt-id-db",
+			"database_id": "4370621d-3291-49cf-b42a-99cd1f286a1a",
+			"remote": true
+		}
+	]
+}

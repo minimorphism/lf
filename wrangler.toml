@@ -1,0 +1,13 @@
+name = "lf"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[[rules]]
+type = "CompiledWasm"
+globs = ["**/*.wasm"]
+fallthrough = true
+
+[[d1_databases]]
+binding = "VOLT_DB"
+database_name = "volt-id-db"
+database_id = "7ce9524f-cb18-45db-b40a-0cb35465e1f9"
